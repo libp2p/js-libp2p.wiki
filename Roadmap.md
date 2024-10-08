@@ -1,4 +1,4 @@
-# 🛣️ Roadmap H2-2024/H1-2025
+# 🛣️ H2-2024/H1-2025
 
 This roadmap document contains the themes upon which developer effort will be concentrated on in 2024/25.
 
