@@ -21,13 +21,6 @@ Having a view on the internal workings of a js-libp2p node is essential to debug
   - Add the missing metrics types, e.g. Histograms, Summaries, etc
   - Implement metrics consistently across transports
 
-### Tuning and reduction of resource usage
-
-JavaScript is a poor choice of language in which to perform computationally expensive operations. Conveniently the ones we need to do (hashing, signing, verification) are largely implemented in native modules or as part of web browser APIs.
-
-  - Profile and benchmark CPU usage
-  - Use this to drive further optimizations in resource usage
-
 ### DevTools
 
 The [js-libp2p-devtools](https://github.com/libp2p/js-libp2p-devtools) plugin is an invaluable resource for debugging a running libp2p node running [@libp2p/devtools-metrics](https://npmjs.com/package/@libp2p/devtools-metrics).
@@ -36,6 +29,13 @@ The [js-libp2p-devtools](https://github.com/libp2p/js-libp2p-devtools) plugin is
   - Publish to browser extension stores
   - Add DHT capability detection
   - Publish as standalone electron app to connect to Node.js/electron/react-native processes using `@libp2p/devtools-metrics`
+
+### Tuning and reduction of resource usage
+
+JavaScript is a poor choice of language in which to perform computationally expensive operations. Conveniently the ones we need to do (hashing, signing, verification) are largely implemented in native modules or as part of web browser APIs.
+
+  - Profile and benchmark CPU usage
+  - Use this to drive further optimizations in resource usage
 
 ## 🌐 Browser connectivity
 
