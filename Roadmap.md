@@ -1,6 +1,6 @@
-# 🛣️ H2-2024/H1-2025
+# 🛣️ 2024-H2/2025-H1
 
-This roadmap document contains the themes upon which developer effort will be concentrated on in 2024/25.
+This roadmap document contains the themes upon which maintainer effort will be concentrated on in 2024/25.
 
 ## 👔 Productionization
 
